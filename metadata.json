@@ -1,0 +1,6 @@
+{
+  "name": "Alter Browser",
+  "description": "Lightweight Frutiger Aero mobile web browser inspired by Servo's modular architecture with privacy shield, multi-tab browsing, bookmarks, and history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
